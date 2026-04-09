@@ -1,0 +1,20 @@
+{
+  "name": "atlassian-cli-dev",
+  "description": "Development marketplace for atlassian-cli skills library",
+  "owner": {
+    "name": "DI Andreas Schrammel, BSc",
+    "email": "andreas@schrammel.codes"
+  },
+  "plugins": [
+    {
+      "name": "atlassian-cli",
+      "description": "Allows Claude Code to communicate with Jira and confluence utilizing Atlassians CLI tool \"acli\"",
+      "version": "0.0.1",
+      "source": "./",
+      "author": {
+        "name": "DI Andreas Schrammel, BSc",
+        "email": "andreas@schrammel.codes"
+      }
+    }
+  ]
+}

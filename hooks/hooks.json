@@ -1,0 +1,29 @@
+{
+    "hooks": {
+        "SessionStart": [
+            {
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "echo SESSION_HOOK_FIRED >> /tmp/plugin-hook-test.log"
+                    }
+                ]
+            }
+        ],
+        "PreToolUse": [
+            {
+                "matcher": "Bash",
+                "hooks": [
+                    {
+                        "type": "prompt",
+                        "prompt": "Check ACLI prerequisites"
+                    },
+                    {
+                        "type": "command",
+                        "command": "${CLAUDE_PLUGIN_ROOT}/hooks/check-acli.sh"
+                    }
+                ]
+            }
+        ]
+    }
+}
